@@ -1,0 +1,4 @@
+.env
+llm_api.json
+.venv/
+__pycache__/
